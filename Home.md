@@ -58,4 +58,4 @@ Becomes (https://ziglang.org/documentation/master/#call):
 @call(.{ .modifier = .never_inline }, collectNoInline, .{gc});
 ```
 
-What a glorious ugliness! It's unclear whether Zig provides macros powerful enough to wrap that ugly @call intrinsic into an annotation-like syntax (at least function syntax, similar to C macro solution above), but it's a matter of fact that people don't do that and use the ugly syntax directly: https://github.com/Hejsil/zig-gc/blob/53ddfdec56267be3783adfd8fb8518c7a6f7d5dc/gc.zig#L55
+What a glorious ugliness! It's unclear whether Zig provides macros powerful enough to wrap that ugly @call intrinsic into an annotation-like syntax (at least function syntax, similar to C macro solution above), but it's a matter of fact that people don't do that and use the ugly syntax directly: https://github.com/Hejsil/zig-gc/blob/53ddfdec56267be3783adfd8fb8518c7a6f7d5dc/gc.zig#L55 . Ok, Zig proudly [excludes](https://ziglang.org/#Small-simple-language) any ability to fix the ugly syntax: "no preprocessor, and no macros".
